@@ -1,0 +1,5 @@
+PowerShell, inside this folder (repo: https://github.com/ShirTory/DaffoMart.shop):
+  Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+  .\push-to-github.ps1 -Repo "https://github.com/ShirTory/DaffoMart.shop.git"
+If it says "Push was rejected":  git push -u origin main --force-with-lease
+Netlify (already linked to this repo) rebuilds automatically.
